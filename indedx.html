@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Naturon Footwear | Home</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="navbar">
+            
+            <a href="indedx.html" class="logo" data-aos="zoom-in" data-aos-duration="1000" >
+                <img src="images/logo.png" alt="">
+            </a>
+            <ul id="sidemenu">
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="indedx.html" class="active">Home</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html">About</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="location.html">Location</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="product.html">Products</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-btn" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="700">
+                <button class="login-btn">Contact Us </button>
+                <button id="toggleBtn" class="toggle-btn">
+                    <img src="images/bar-icon.svg" alt="">
+                </button>
+            </div>
+        </div>
+            <div class="bottom-content">
+                <div class="bottom-left">
+                    <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">Your feet <br>deserve <br> the best</h1>
+                    <p data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1100">Naturon is your ultimate destination for stylish and comfortable footwear. We combine modern designs with high-quality materials to bring you shoes that look great and feel even better. From casual wear to formal occasions, Naturon ensures every step you take is confident and comfortable.</p>
+                    <div class="btn-sec">
+                        <button data-aos="fade-right" data-aos-duration="1000" data-aos-delay="1300">Shop Now</button>
+                        <button data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1300">Category</button>
+                    </div>
+                </div>
+                <div class="bottom-right">
+                    <img src="images/bg-effact.png" alt="" class="bg-effect" data-aos="zoom-in" data-aos-duration="2000">
+                    <img src="images/shoes-img.png" alt="" class="shoes-img" data-aos="zoom-out" data-aos-duration="2000">
+                </div>
+            </div>
+            <footer><a href="https://hassandeveloper74-ayy.github.io/My-porfolio/"> © 2026 All Right Reserves | ZYLO TECH </a> </footer> 
+    </div>
+    <script>
+        const toggleBtn = document.getElementById("toggleBtn")
+        const sideMenu = document.getElementById("sidemenu")
+
+        toggleBtn.addEventListener("click", () => {
+            sideMenu.classList.toggle("active")
+        })
+    </script>
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+      <script>
+        AOS.init({offset:0});
+      </script>
+</body>
+</html>

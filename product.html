@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="stylesheet" href="style.css">
+    <title>Naturon Footwear | Products</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="navbar">
+           
+            <a href="indedx.html" class="logo" data-aos="zoom-in" data-aos-duration="1000" >
+                <img src="images/logo.png" alt="">
+            </a>
+            <ul id="sidemenu">
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="indedx.html" class="active">Home</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html">About</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="location.html">Location</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="product.html">Products</a></li>
+                <li data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="nav-btn" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="700">
+              
+                
+            </div>
+        </div>
+            <div class="bottom-content">
+                <div class="bottom-left">
+                    <h1 data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">Our Collection</h1>
+                    <p data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1100">Step into the world of Naturon with our exclusive collection of footwear for every occasion. From trendy sneakers and casual shoes to elegant formal footwear, each product is designed to blend comfort with fashion. Explore our full range, choose your perfect pair, and enjoy the perfect fit and long-lasting quality that Naturon is known for. Browse by category, color, or price, and find the shoes that match your style and lifestyle.  </p>
+                    <div class="btn-sec">
+                        <button data-aos="fade-right" data-aos-duration="1000" data-aos-delay="1300">Shop Now</button>
+                        <button data-aos="fade-left" data-aos-duration="1000" data-aos-delay="1300">Category</button>
+                    </div>
+                </div>
+                <div class="bottom-right">
+                    <img src="images/bg-effact.png" alt="" class="bg-effect" data-aos="zoom-in" data-aos-duration="2000">
+                    <img src="images/shoes-img.png" alt="" class="shoes-img" data-aos="zoom-out" data-aos-duration="2000">
+                </div>
+            </div>
+            
+    <div class="cart">
+        <h3>Cart</h3>
+        <div id="cart-items"></div>
+        <p>Total:<span id="total">0 PKR</span></p>
+        <button onclick="showOrderForm()">Checkout</button>
+    </div>
+
+    <div class="products">
+        <div class="product">
+            <img src="data:image/jpeg;base64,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" alt="Nike Dunk High By You Custom ">
+            <h3>Nike Dunk High By You Custom </h3>
+            <p>61,000 PKR(Rupee)</p>
+            <button onclick="addToCart('Nike Dunk High By You Custom ', 61000)">Add to Cart</button>
+        </div>
+        
+        <!-- Add more products as needed -->
+
+    </div>
+
+   
+    <div id="order-form">
+        <h3>Order Details</h3>
+        <form id="orderForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="text" id="address" placeholder="Shipping Address" required>
+            <textarea id="notes" placeholder="Additional Notes"></textarea>
+            <button type="submit">Submit Order to WhatsApp</button>
+        </form>
+    </div>
+
+    
+            <footer><a href="https://hassandeveloper74-ayy.github.io/My-porfolio/"> © 2026 All Right Reserves | ZYLO TECH </a> </footer> 
+    </div>
+    <script>
+        const toggleBtn = document.getElementById("toggleBtn")
+        const sideMenu = document.getElementById("sidemenu")
+
+        toggleBtn.addEventListener("click", () => {
+            sideMenu.classList.toggle("active")
+        })
+    </script>
+      <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+      <script>
+        AOS.init({offset:0});
+      </script>
+      
+    <script>
+    let cart = [];
+    let total = 0;
+
+    function addToCart(name, price) {
+        cart.push({ name, price });
+        total += price;
+        updateCart();
+    }
+
+    function updateCart() {
+        const cartItems = document.getElementById('cart-items');
+        cartItems.innerHTML = cart.map(item => `<div class="cart-item">${item.name} - ${item.price}</div>`).join('');
+        document.getElementById('total').textContent = total;
+    }
+
+    function showOrderForm() {
+        if (cart.length === 0) {
+            alert('Cart is empty!');
+            return;
+        }
+        document.getElementById('order-form').style.display = 'block';
+    }
+
+    document.getElementById('orderForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const address = document.getElementById('address').value;
+        const notes = document.getElementById('notes').value;
+
+        if (!name || !email || !address) {
+            alert('Please fill in all required fields.');
+            return;
+        }
+
+        const orderSummary = `New Order from ${name}\nEmail: ${email}\nAddress: ${address}\nNotes: ${notes}\nItems:\n${cart.map(item => `- ${item.name}: $${item.price}`).join('\n')}\nTotal: $${total}`;
+
+        const whatsappUrl = `https://wa.me/+923163555373?text=${encodeURIComponent(orderSummary)}`; 
+        
+        window.location.href = whatsappUrl;
+       
+    });
+</script>
+</body>
+</html> 
